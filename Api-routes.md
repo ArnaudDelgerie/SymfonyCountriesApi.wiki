@@ -10,3 +10,6 @@
 * "/country/uncode/{uncode}" => fetch country by Un code (queryParam : "lang" => "en", "fr", "de", "es", "it" , "pt" or "ru". (default: en))
 * "/countries/name/{countryName}" => fecth country by name or partial name (queryParam : "lang" => "en", "fr", "de", "es", "it" , "pt" or "ru". (default: en))
 * "/country/flag/{flagFileName}" => fetch country flag (the flag file name is provided by the above routes)
+
+### Test
+* You can test the API by importing in postman the file "CountriesApi.postman_collection.json" present at the root of the repository.
